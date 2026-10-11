@@ -307,6 +307,8 @@ p { margin: 0 0 1em; }
 .about-aside { position: sticky; top: 24px; margin: 0; }
 .about-aside img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); }
 @media (max-width: 900px) { .about-page { grid-template-columns: 1fr; gap: 32px; } .about-aside { position: static; order: -1; } .about-aside img { aspect-ratio: 16 / 9; } }
+.about-aside--portrait img { object-position: 50% 20%; box-shadow: var(--shadow); }
+@media (max-width: 900px) { .about-aside--portrait { max-width: 280px; } .about-aside--portrait img { aspect-ratio: 4 / 5; } }
 .philosophy { display: grid; gap: 18px; margin: 18px 0 8px; }
 .philosophy div { padding: 16px 20px; border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
 .philosophy h3 { margin: 0 0 4px; font-size: 1.35rem; }
