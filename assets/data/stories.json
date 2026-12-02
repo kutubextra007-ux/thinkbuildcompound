@@ -2,6 +2,20 @@
   "_how_to_add": "Add one object per story. Newest first is not required; the site sorts by date. Set draft:true to hide.",
   "stories": [
     {
+      "slug": "thinking-in-decades",
+      "title": "Thinking in Decades",
+      "url": "stories/thinking-in-decades.html",
+      "date": "2026-12-01",
+      "category": "compound",
+      "tags": [
+        "Investing"
+      ],
+      "excerpt": "What Warren Buffett taught me about investing, patience, and time.",
+      "image": "assets/images/thinking-in-decades-rings.svg",
+      "imageAlt": "A tree trunk cross-section with many growth rings, one for each year",
+      "readMinutes": 2
+    },
+    {
       "slug": "too-successful-to-start-over",
       "title": "Too Successful to Start Over, Too Curious to Stand Still",
       "url": "stories/too-successful-to-start-over.html",

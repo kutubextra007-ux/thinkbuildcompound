@@ -207,6 +207,8 @@ p { margin: 0 0 1em; }
 .card-tags .cat { color: var(--think); }
 .card[data-category="build"] .card-tags .cat { color: var(--build); }
 .card[data-category="compound"] .card-tags .cat { color: var(--compound); }
+.card-tags[data-category="build"] .cat { color: var(--build); }
+.card-tags[data-category="compound"] .cat { color: var(--compound); }
 .card h3 { font-size: 1.22rem; margin: 0 0 8px; }
 .card h3 a { text-decoration: none; }
 .card h3 a::after { content: ""; position: absolute; inset: 0; } /* whole card clickable */
