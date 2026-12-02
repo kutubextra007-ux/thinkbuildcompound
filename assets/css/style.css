@@ -327,6 +327,9 @@ p { margin: 0 0 1em; }
 .article-figure { margin: 0 auto; max-width: 1000px; padding: 0 var(--gutter); }
 .article-figure img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; border-radius: var(--radius); }
 .article-figure--wide img { aspect-ratio: auto; }
+.article-figure--portrait { max-width: 520px; }
+.article-figure--portrait img { aspect-ratio: auto; }
+.article-figure figcaption { margin-top: 10px; font-size: .8rem; color: var(--ink-faint); text-align: center; }
 .article-body { padding: 36px 0 24px; }
 .article-body .prose li { font-family: var(--serif); font-size: 1.2rem; line-height: 1.6; margin: .35em 0; }
 .article-body .prose { max-width: 760px; }
